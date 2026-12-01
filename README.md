@@ -96,7 +96,7 @@ A local-first application for **organizing forensic investigations**. The curren
 <td width="55%" valign="top">
 
 **Hack The Box · Sherlocks**  
-[![HTB Sherlocks](https://img.shields.io/badge/HTB-Sherlocks-9FEF00?style=flat-square&logo=hackthebox&logoColor=111111)](https://app.hackthebox.com/sherlocks)
+[![HTB Sherlocks](https://img.shields.io/badge/HTB-My%20Profile-9FEF00?style=flat-square&logo=hackthebox&logoColor=111111)](https://app.hackthebox.com/users/2667367)
 ![Practice](https://img.shields.io/badge/FOCUS-Forensic%20investigations-29465B?style=flat-square)
 
 Investigating Windows artifacts, execution and persistence traces, timelines, and incident reconstruction through practical DFIR challenges. Detailed case studies and write-ups live exclusively on my **[technical blog](https://lehelige.com)**.
