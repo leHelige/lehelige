@@ -9,6 +9,7 @@
 [![Website](https://img.shields.io/badge/WEBSITE-lehelige.com-14213D?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://lehelige.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lehelige/)
 [![GitHub](https://img.shields.io/badge/GITHUB-Projects-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lehelige)
+[![Hack The Box](https://img.shields.io/badge/HACK%20THE%20BOX-Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=white)](https://app.hackthebox.com/users/2667367)
 
 ![Focus](https://img.shields.io/badge/FOCUS-Hands--on%20DFIR-244C66?style=flat-square)
 ![Credential](https://img.shields.io/badge/CERTIFICATION-CompTIA%20Security%2B-496778?style=flat-square)
